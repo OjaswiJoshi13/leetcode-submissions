@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [0835-image-overlap](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0994-rotting-oranges) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [0931-minimum-falling-path-sum](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1143-longest-common-subsequence) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0743-network-delay-time) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0802-find-eventual-safe-states) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0733-flood-fill) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [0835-image-overlap](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0994-rotting-oranges) |
@@ -359,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0494-target-sum) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [1096-brace-expansion-ii](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
@@ -439,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0139-word-break) |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -546,4 +552,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1352-product-of-the-last-k-numbers) |
+## Heuristic Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
+## A* Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
 <!---LeetCode Topics End-->
