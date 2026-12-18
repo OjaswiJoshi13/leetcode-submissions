@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2256-minimum-average-difference) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3524-find-x-value-of-array-i) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1267-count-servers-that-communicate) |
 | [1765-map-of-highest-peak](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1765-map-of-highest-peak) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
