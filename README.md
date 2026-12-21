@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2304-minimum-path-cost-in-a-grid) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3524-find-x-value-of-array-i) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
