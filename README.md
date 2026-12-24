@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0233-number-of-digit-one](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0233-number-of-digit-one) |
+| [0319-bulb-switcher](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0343-integer-break) |
 | [0365-water-and-jug-problem](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -605,4 +606,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0773-sliding-puzzle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
