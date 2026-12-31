@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/OjaswiJoshi13/leetcode-submissions/tree/master/1791-find-center-of-star-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
